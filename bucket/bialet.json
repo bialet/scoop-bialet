@@ -1,13 +1,13 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "1.4.7",
+  "version": "1.4.8",
   "description": "Single-process web framework with embedded Wren and SQLite.",
   "homepage": "https://bialet.dev",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/bialet/bialet/releases/download/v1.4.7/bialet-v1.4.7-windows-x86_64.zip",
-      "hash": "b046d8c169df27ea8380ca8b766ecd2ac23a2800bc477e7f15d6aba68dbae7b4"
+      "url": "https://github.com/bialet/bialet/releases/download/v1.4.8/bialet-v1.4.8-windows-x86_64.zip",
+      "hash": "568c3e8d41442158a2e23457cd03cbab7d9aa15a512caaa42b66a3f507218e88"
     }
   },
   "bin": "bialet.exe",
